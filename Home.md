@@ -1,1 +1,2 @@
-Welcome to the HowieMC-Wiki wiki!
+Welcome to the HowieMC-Wiki!
+This is where you will find all the information on the server. Such as information on the Kingdoms plugin, jobs, monsters, events, quests, classes, realms, and the economy. 
